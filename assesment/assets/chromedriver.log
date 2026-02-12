@@ -1,0 +1,425 @@
+[1770879428.961][INFO]: Starting ChromeDriver 144.0.7559.133 (7da823b1d594d1b49797911900e003ec96a8c0e7-refs/branch-heads/7559@{#4253}) on port 18564
+[1770879428.961][INFO]: Please see https://chromedriver.chromium.org/security-considerations for suggestions on keeping ChromeDriver safe.
+[1770879428.963][INFO]: ChromeDriver was started successfully on port 18564
+[1770879428.997][INFO]: [83903d26d21bda0c81d3c289cf3ce383] COMMAND InitSession {
+   "capabilities": {
+      "firstMatch": [ {
+         "browserName": "chrome",
+         "goog:chromeOptions": {
+            "args": [ "--remote-allow-origins=*" ],
+            "binary": "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome",
+            "extensions": [  ]
+         },
+         "goog:loggingPrefs": {
+            "browser": "ALL",
+            "driver": "ALL"
+         }
+      } ]
+   }
+}
+[1770879428.998][INFO]: Populating Preferences file: {
+   "alternate_error_pages": {
+      "enabled": false
+   },
+   "autofill": {
+      "enabled": false
+   },
+   "browser": {
+      "check_default_browser": false
+   },
+   "distribution": {
+      "import_bookmarks": false,
+      "import_history": false,
+      "import_search_engine": false,
+      "make_chrome_default_for_user": false,
+      "skip_first_run_ui": true
+   },
+   "dns_prefetching": {
+      "enabled": false
+   },
+   "profile": {
+      "content_settings": {
+         "pattern_pairs": {
+            "https://*,*": {
+               "media-stream": {
+                  "audio": "Default",
+                  "video": "Default"
+               }
+            }
+         }
+      },
+      "default_content_setting_values": {
+         "geolocation": 1
+      },
+      "default_content_settings": {
+         "geolocation": 1,
+         "mouselock": 1,
+         "notifications": 1,
+         "popups": 1,
+         "ppapi-broker": 1
+      },
+      "password_manager_enabled": false
+   },
+   "safebrowsing": {
+      "enabled": false
+   },
+   "search": {
+      "suggest_enabled": false
+   },
+   "translate": {
+      "enabled": false
+   }
+}
+[1770879428.998][INFO]: Populating Local State file: {
+   "background_mode": {
+      "enabled": false
+   },
+   "ssl": {
+      "rev_checking": {
+         "enabled": false
+      }
+   }
+}
+[1770879428.999][INFO]: ChromeDriver supports communication with Chrome via pipes. This is more reliable and more secure.
+[1770879428.999][INFO]: Use the --remote-debugging-pipe Chrome switch instead of the default --remote-debugging-port to enable this communication mode.
+[1770879428.999][INFO]: Launching chrome: /Applications/Google Chrome.app/Contents/MacOS/Google Chrome --allow-pre-commit-input --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-client-side-phishing-detection --disable-default-apps --disable-features=IgnoreDuplicateNavs,Prewarm --disable-hang-monitor --disable-popup-blocking --disable-prompt-on-repost --disable-sync --enable-automation --enable-logging --log-level=0 --no-first-run --no-service-autorun --password-store=basic --remote-allow-origins=* --remote-debugging-port=0 --test-type=webdriver --use-mock-keychain --user-data-dir=/var/folders/p2/chmmwk0s52n7kj8xr3894jv00000gn/T/org.chromium.Chromium.scoped_dir.i39uq5 data:,
+[1770879429.504][INFO]: resolved localhost to ["127.0.0.1","::1"]
+[1770879429.507][INFO]: [83903d26d21bda0c81d3c289cf3ce383] RESPONSE InitSession {
+   "capabilities": {
+      "acceptInsecureCerts": false,
+      "browserName": "chrome",
+      "browserVersion": "144.0.7559.133",
+      "chrome": {
+         "chromedriverVersion": "144.0.7559.133 (7da823b1d594d1b49797911900e003ec96a8c0e7-refs/branch-heads/7559@{#4253})",
+         "userDataDir": "/var/folders/p2/chmmwk0s52n7kj8xr3894jv00000gn/T/org.chromium.Chromium.scoped_dir.i39uq5"
+      },
+      "fedcm:accounts": true,
+      "goog:chromeOptions": {
+         "debuggerAddress": "localhost:49636"
+      },
+      "goog:processID": 4838,
+      "networkConnectionEnabled": false,
+      "pageLoadStrategy": "normal",
+      "platformName": "mac",
+      "proxy": {
+      },
+      "setWindowRect": true,
+      "strictFileInteractability": false,
+      "timeouts": {
+         "implicit": 0,
+         "pageLoad": 300000,
+         "script": 30000
+      },
+      "unhandledPromptBehavior": "dismiss and notify",
+      "webauthn:extension:credBlob": true,
+      "webauthn:extension:largeBlob": true,
+      "webauthn:extension:minPinLength": true,
+      "webauthn:extension:prf": true,
+      "~~~": "..."
+   },
+   "sessionId": "83903d26d21bda0c81d3c289cf3ce383"
+}
+[1770879429.545][INFO]: [83903d26d21bda0c81d3c289cf3ce383] COMMAND MaximizeWindow {
+}
+[1770879429.545][INFO]: Waiting for pending navigations...
+[1770879429.546][INFO]: Done waiting for pending navigations. Status: ok
+[1770879429.560][INFO]: Waiting for pending navigations...
+[1770879429.560][INFO]: Done waiting for pending navigations. Status: ok
+[1770879429.560][INFO]: [83903d26d21bda0c81d3c289cf3ce383] RESPONSE MaximizeWindow {
+   "height": 872,
+   "width": 1512,
+   "x": 0,
+   "y": 33
+}
+[1770879429.564][INFO]: [83903d26d21bda0c81d3c289cf3ce383] COMMAND Navigate {
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSep9LTMntH5YqIXa5nkiPKSs283kdwitBBhXWyZdAS-e4CxBQ/viewform"
+}
+[1770879429.564][INFO]: Waiting for pending navigations...
+[1770879429.564][INFO]: Done waiting for pending navigations. Status: ok
+[1770879430.172][INFO]: Waiting for pending navigations...
+[1770879430.172][INFO]: Done waiting for pending navigations. Status: ok
+[1770879430.172][INFO]: [83903d26d21bda0c81d3c289cf3ce383] RESPONSE Navigate
+[1770879430.177][INFO]: [83903d26d21bda0c81d3c289cf3ce383] COMMAND FindElement {
+   "using": "xpath",
+   "value": "(//input[@type='text'])[1]"
+}
+[1770879430.177][INFO]: Waiting for pending navigations...
+[1770879430.177][INFO]: Done waiting for pending navigations. Status: ok
+[1770879430.191][INFO]: Waiting for pending navigations...
+[1770879430.469][INFO]: Done waiting for pending navigations. Status: ok
+[1770879430.473][INFO]: Waiting for pending navigations...
+[1770879430.474][INFO]: Done waiting for pending navigations. Status: ok
+[1770879430.474][INFO]: [83903d26d21bda0c81d3c289cf3ce383] RESPONSE FindElement {
+   "element-6066-11e4-a52e-4f735466cecf": "f.CB6BAE40A2FC2E5787BC5235C05660A0.d.D5AFFBDB4BB6764669543287E887EB7A.e.6"
+}
+[1770879430.477][INFO]: [83903d26d21bda0c81d3c289cf3ce383] COMMAND ClearElement {
+   "id": "f.CB6BAE40A2FC2E5787BC5235C05660A0.d.D5AFFBDB4BB6764669543287E887EB7A.e.6"
+}
+[1770879430.477][INFO]: Waiting for pending navigations...
+[1770879430.478][INFO]: Done waiting for pending navigations. Status: ok
+[1770879430.486][INFO]: 
+	=== NOTE: ===
+	The Clear command in ChromeDriver 2.43 and above
+	has been updated to conform to the current standard,
+	including raising blur event after clearing.
+
+[1770879430.492][INFO]: Waiting for pending navigations...
+[1770879430.492][INFO]: Done waiting for pending navigations. Status: ok
+[1770879430.492][INFO]: [83903d26d21bda0c81d3c289cf3ce383] RESPONSE ClearElement ERROR invalid element state: Element is not currently interactable and may not be manipulated
+  (Session info: chrome=144.0.7559.133)
+[1770879430.496][INFO]: [83903d26d21bda0c81d3c289cf3ce383] COMMAND FindElement {
+   "using": "xpath",
+   "value": "//textarea[@aria-label='Your answer']"
+}
+[1770879430.496][INFO]: Waiting for pending navigations...
+[1770879430.496][INFO]: Done waiting for pending navigations. Status: ok
+[1770879430.499][INFO]: Waiting for pending navigations...
+[1770879430.499][INFO]: Done waiting for pending navigations. Status: ok
+[1770879430.499][INFO]: [83903d26d21bda0c81d3c289cf3ce383] RESPONSE FindElement {
+   "element-6066-11e4-a52e-4f735466cecf": "f.CB6BAE40A2FC2E5787BC5235C05660A0.d.D5AFFBDB4BB6764669543287E887EB7A.e.7"
+}
+[1770879430.501][INFO]: [83903d26d21bda0c81d3c289cf3ce383] COMMAND ExecuteScript {
+   "args": [ {
+      "element-6066-11e4-a52e-4f735466cecf": "f.CB6BAE40A2FC2E5787BC5235C05660A0.d.D5AFFBDB4BB6764669543287E887EB7A.e.7"
+   } ],
+   "script": "arguments[0].scrollIntoView(true);"
+}
+[1770879430.501][INFO]: Waiting for pending navigations...
+[1770879430.501][INFO]: Done waiting for pending navigations. Status: ok
+[1770879430.502][INFO]: Waiting for pending navigations...
+[1770879430.502][INFO]: Done waiting for pending navigations. Status: ok
+[1770879430.502][INFO]: [83903d26d21bda0c81d3c289cf3ce383] RESPONSE ExecuteScript null
+[1770879430.503][INFO]: [83903d26d21bda0c81d3c289cf3ce383] COMMAND ClickElement {
+   "id": "f.CB6BAE40A2FC2E5787BC5235C05660A0.d.D5AFFBDB4BB6764669543287E887EB7A.e.7"
+}
+[1770879430.503][INFO]: Waiting for pending navigations...
+[1770879430.504][INFO]: Done waiting for pending navigations. Status: ok
+[1770879430.565][INFO]: Waiting for pending navigations...
+[1770879430.565][INFO]: Done waiting for pending navigations. Status: ok
+[1770879430.565][INFO]: [83903d26d21bda0c81d3c289cf3ce383] RESPONSE ClickElement
+[1770879430.567][INFO]: [83903d26d21bda0c81d3c289cf3ce383] COMMAND ClearElement {
+   "id": "f.CB6BAE40A2FC2E5787BC5235C05660A0.d.D5AFFBDB4BB6764669543287E887EB7A.e.7"
+}
+[1770879430.567][INFO]: Waiting for pending navigations...
+[1770879430.567][INFO]: Done waiting for pending navigations. Status: ok
+[1770879430.578][INFO]: Waiting for pending navigations...
+[1770879430.578][INFO]: Done waiting for pending navigations. Status: ok
+[1770879430.578][INFO]: [83903d26d21bda0c81d3c289cf3ce383] RESPONSE ClearElement
+[1770879430.581][INFO]: [83903d26d21bda0c81d3c289cf3ce383] COMMAND TypeElement {
+   "id": "f.CB6BAE40A2FC2E5787BC5235C05660A0.d.D5AFFBDB4BB6764669543287E887EB7A.e.7",
+   "text": "I want to be the best QA Engineer! 1770879430495",
+   "value": [ "I", " ", "w", "a", "n", "t", " ", "t", "o", " ", "b", "e", " ", "t", "h", "e", " ", "b", "e", "s", "t", " ", "Q", "A", " ", "E", "n", "g", "i", "n", "e", "e", "r", "!", " ", "1", "7", "7", "0", "8", "7", "9", "4", "3", "0", "4", "9", "5" ]
+}
+[1770879430.581][INFO]: Waiting for pending navigations...
+[1770879430.581][INFO]: Done waiting for pending navigations. Status: ok
+[1770879430.633][INFO]: Waiting for pending navigations...
+[1770879430.634][INFO]: Done waiting for pending navigations. Status: ok
+[1770879430.634][INFO]: [83903d26d21bda0c81d3c289cf3ce383] RESPONSE TypeElement
+[1770879430.635][INFO]: [83903d26d21bda0c81d3c289cf3ce383] COMMAND FindElement {
+   "using": "xpath",
+   "value": "//span[contains(text(),'0 - 2')]"
+}
+[1770879430.635][INFO]: Waiting for pending navigations...
+[1770879430.635][INFO]: Done waiting for pending navigations. Status: ok
+[1770879430.638][INFO]: Waiting for pending navigations...
+[1770879430.639][INFO]: Done waiting for pending navigations. Status: ok
+[1770879430.639][INFO]: [83903d26d21bda0c81d3c289cf3ce383] RESPONSE FindElement {
+   "element-6066-11e4-a52e-4f735466cecf": "f.CB6BAE40A2FC2E5787BC5235C05660A0.d.D5AFFBDB4BB6764669543287E887EB7A.e.22"
+}
+[1770879430.640][INFO]: [83903d26d21bda0c81d3c289cf3ce383] COMMAND ClickElement {
+   "id": "f.CB6BAE40A2FC2E5787BC5235C05660A0.d.D5AFFBDB4BB6764669543287E887EB7A.e.22"
+}
+[1770879430.640][INFO]: Waiting for pending navigations...
+[1770879430.640][INFO]: Done waiting for pending navigations. Status: ok
+[1770879430.657][INFO]: Waiting for pending navigations...
+[1770879430.657][INFO]: Done waiting for pending navigations. Status: ok
+[1770879430.657][INFO]: [83903d26d21bda0c81d3c289cf3ce383] RESPONSE ClickElement
+[1770879430.658][INFO]: [83903d26d21bda0c81d3c289cf3ce383] COMMAND FindElement {
+   "using": "xpath",
+   "value": "//span[contains(text(),'Java')]"
+}
+[1770879430.658][INFO]: Waiting for pending navigations...
+[1770879430.659][INFO]: Done waiting for pending navigations. Status: ok
+[1770879430.661][INFO]: Waiting for pending navigations...
+[1770879430.662][INFO]: Done waiting for pending navigations. Status: ok
+[1770879430.662][INFO]: [83903d26d21bda0c81d3c289cf3ce383] RESPONSE FindElement {
+   "element-6066-11e4-a52e-4f735466cecf": "f.CB6BAE40A2FC2E5787BC5235C05660A0.d.D5AFFBDB4BB6764669543287E887EB7A.e.23"
+}
+[1770879430.663][INFO]: [83903d26d21bda0c81d3c289cf3ce383] COMMAND ClickElement {
+   "id": "f.CB6BAE40A2FC2E5787BC5235C05660A0.d.D5AFFBDB4BB6764669543287E887EB7A.e.23"
+}
+[1770879430.663][INFO]: Waiting for pending navigations...
+[1770879430.663][INFO]: Done waiting for pending navigations. Status: ok
+[1770879430.679][INFO]: Waiting for pending navigations...
+[1770879430.680][INFO]: Done waiting for pending navigations. Status: ok
+[1770879430.680][INFO]: [83903d26d21bda0c81d3c289cf3ce383] RESPONSE ClickElement
+[1770879430.682][INFO]: [83903d26d21bda0c81d3c289cf3ce383] COMMAND FindElement {
+   "using": "xpath",
+   "value": "//span[contains(text(),'Selenium')]"
+}
+[1770879430.682][INFO]: Waiting for pending navigations...
+[1770879430.682][INFO]: Done waiting for pending navigations. Status: ok
+[1770879430.685][INFO]: Waiting for pending navigations...
+[1770879430.685][INFO]: Done waiting for pending navigations. Status: ok
+[1770879430.685][INFO]: [83903d26d21bda0c81d3c289cf3ce383] RESPONSE FindElement {
+   "element-6066-11e4-a52e-4f735466cecf": "f.CB6BAE40A2FC2E5787BC5235C05660A0.d.D5AFFBDB4BB6764669543287E887EB7A.e.24"
+}
+[1770879430.686][INFO]: [83903d26d21bda0c81d3c289cf3ce383] COMMAND ClickElement {
+   "id": "f.CB6BAE40A2FC2E5787BC5235C05660A0.d.D5AFFBDB4BB6764669543287E887EB7A.e.24"
+}
+[1770879430.686][INFO]: Waiting for pending navigations...
+[1770879430.686][INFO]: Done waiting for pending navigations. Status: ok
+[1770879430.702][INFO]: Waiting for pending navigations...
+[1770879430.702][INFO]: Done waiting for pending navigations. Status: ok
+[1770879430.702][INFO]: [83903d26d21bda0c81d3c289cf3ce383] RESPONSE ClickElement
+[1770879430.703][INFO]: [83903d26d21bda0c81d3c289cf3ce383] COMMAND FindElement {
+   "using": "xpath",
+   "value": "//span[contains(text(),'TestNG')]"
+}
+[1770879430.703][INFO]: Waiting for pending navigations...
+[1770879430.703][INFO]: Done waiting for pending navigations. Status: ok
+[1770879430.707][INFO]: Waiting for pending navigations...
+[1770879430.707][INFO]: Done waiting for pending navigations. Status: ok
+[1770879430.707][INFO]: [83903d26d21bda0c81d3c289cf3ce383] RESPONSE FindElement {
+   "element-6066-11e4-a52e-4f735466cecf": "f.CB6BAE40A2FC2E5787BC5235C05660A0.d.D5AFFBDB4BB6764669543287E887EB7A.e.25"
+}
+[1770879430.708][INFO]: [83903d26d21bda0c81d3c289cf3ce383] COMMAND ClickElement {
+   "id": "f.CB6BAE40A2FC2E5787BC5235C05660A0.d.D5AFFBDB4BB6764669543287E887EB7A.e.25"
+}
+[1770879430.708][INFO]: Waiting for pending navigations...
+[1770879430.708][INFO]: Done waiting for pending navigations. Status: ok
+[1770879430.724][INFO]: Waiting for pending navigations...
+[1770879430.724][INFO]: Done waiting for pending navigations. Status: ok
+[1770879430.724][INFO]: [83903d26d21bda0c81d3c289cf3ce383] RESPONSE ClickElement
+[1770879430.726][INFO]: [83903d26d21bda0c81d3c289cf3ce383] COMMAND FindElement {
+   "using": "xpath",
+   "value": "//span[normalize-space()='Choose']"
+}
+[1770879430.726][INFO]: Waiting for pending navigations...
+[1770879430.726][INFO]: Done waiting for pending navigations. Status: ok
+[1770879430.729][INFO]: Waiting for pending navigations...
+[1770879430.729][INFO]: Done waiting for pending navigations. Status: ok
+[1770879430.729][INFO]: [83903d26d21bda0c81d3c289cf3ce383] RESPONSE FindElement {
+   "element-6066-11e4-a52e-4f735466cecf": "f.CB6BAE40A2FC2E5787BC5235C05660A0.d.D5AFFBDB4BB6764669543287E887EB7A.e.26"
+}
+[1770879430.731][INFO]: [83903d26d21bda0c81d3c289cf3ce383] COMMAND ExecuteScript {
+   "args": [ {
+      "element-6066-11e4-a52e-4f735466cecf": "f.CB6BAE40A2FC2E5787BC5235C05660A0.d.D5AFFBDB4BB6764669543287E887EB7A.e.26"
+   } ],
+   "script": "arguments[0].scrollIntoView(true);"
+}
+[1770879430.731][INFO]: Waiting for pending navigations...
+[1770879430.731][INFO]: Done waiting for pending navigations. Status: ok
+[1770879430.732][INFO]: Waiting for pending navigations...
+[1770879430.732][INFO]: Done waiting for pending navigations. Status: ok
+[1770879430.732][INFO]: [83903d26d21bda0c81d3c289cf3ce383] RESPONSE ExecuteScript null
+[1770879430.733][INFO]: [83903d26d21bda0c81d3c289cf3ce383] COMMAND ClickElement {
+   "id": "f.CB6BAE40A2FC2E5787BC5235C05660A0.d.D5AFFBDB4BB6764669543287E887EB7A.e.26"
+}
+[1770879430.733][INFO]: Waiting for pending navigations...
+[1770879430.733][INFO]: Done waiting for pending navigations. Status: ok
+[1770879430.748][INFO]: Waiting for pending navigations...
+[1770879430.748][INFO]: Done waiting for pending navigations. Status: ok
+[1770879430.748][INFO]: [83903d26d21bda0c81d3c289cf3ce383] RESPONSE ClickElement
+[1770879430.750][INFO]: [83903d26d21bda0c81d3c289cf3ce383] COMMAND FindElements {
+   "using": "xpath",
+   "value": "//div[contains(@class,'ncFHed')]//span"
+}
+[1770879430.750][INFO]: Waiting for pending navigations...
+[1770879430.750][INFO]: Done waiting for pending navigations. Status: ok
+[1770879430.753][INFO]: Waiting for pending navigations...
+[1770879430.753][INFO]: Done waiting for pending navigations. Status: ok
+[1770879430.753][INFO]: [83903d26d21bda0c81d3c289cf3ce383] RESPONSE FindElements [  ]
+[1770879430.755][INFO]: [83903d26d21bda0c81d3c289cf3ce383] COMMAND FindElement {
+   "using": "xpath",
+   "value": "//input[@type='date']"
+}
+[1770879430.755][INFO]: Waiting for pending navigations...
+[1770879430.755][INFO]: Done waiting for pending navigations. Status: ok
+[1770879430.758][INFO]: Waiting for pending navigations...
+[1770879430.758][INFO]: Done waiting for pending navigations. Status: ok
+[1770879430.758][INFO]: [83903d26d21bda0c81d3c289cf3ce383] RESPONSE FindElement {
+   "element-6066-11e4-a52e-4f735466cecf": "f.CB6BAE40A2FC2E5787BC5235C05660A0.d.D5AFFBDB4BB6764669543287E887EB7A.e.8"
+}
+[1770879430.759][INFO]: [83903d26d21bda0c81d3c289cf3ce383] COMMAND ClearElement {
+   "id": "f.CB6BAE40A2FC2E5787BC5235C05660A0.d.D5AFFBDB4BB6764669543287E887EB7A.e.8"
+}
+[1770879430.759][INFO]: Waiting for pending navigations...
+[1770879430.760][INFO]: Done waiting for pending navigations. Status: ok
+[1770879430.769][INFO]: Waiting for pending navigations...
+[1770879430.769][INFO]: Done waiting for pending navigations. Status: ok
+[1770879430.769][INFO]: [83903d26d21bda0c81d3c289cf3ce383] RESPONSE ClearElement
+[1770879430.770][INFO]: [83903d26d21bda0c81d3c289cf3ce383] COMMAND TypeElement {
+   "id": "f.CB6BAE40A2FC2E5787BC5235C05660A0.d.D5AFFBDB4BB6764669543287E887EB7A.e.8",
+   "text": "05/02/2026",
+   "value": [ "0", "5", "/", "0", "2", "/", "2", "0", "2", "6" ]
+}
+[1770879430.770][INFO]: Waiting for pending navigations...
+[1770879430.771][INFO]: Done waiting for pending navigations. Status: ok
+[1770879430.787][INFO]: Waiting for pending navigations...
+[1770879430.788][INFO]: Done waiting for pending navigations. Status: ok
+[1770879430.788][INFO]: [83903d26d21bda0c81d3c289cf3ce383] RESPONSE TypeElement
+[1770879430.789][INFO]: [83903d26d21bda0c81d3c289cf3ce383] COMMAND FindElement {
+   "using": "xpath",
+   "value": "//input[@aria-label='Hour']"
+}
+[1770879430.789][INFO]: Waiting for pending navigations...
+[1770879430.789][INFO]: Done waiting for pending navigations. Status: ok
+[1770879430.792][INFO]: Waiting for pending navigations...
+[1770879430.792][INFO]: Done waiting for pending navigations. Status: ok
+[1770879430.792][INFO]: [83903d26d21bda0c81d3c289cf3ce383] RESPONSE FindElement {
+   "element-6066-11e4-a52e-4f735466cecf": "f.CB6BAE40A2FC2E5787BC5235C05660A0.d.D5AFFBDB4BB6764669543287E887EB7A.e.9"
+}
+[1770879430.793][INFO]: [83903d26d21bda0c81d3c289cf3ce383] COMMAND TypeElement {
+   "id": "f.CB6BAE40A2FC2E5787BC5235C05660A0.d.D5AFFBDB4BB6764669543287E887EB7A.e.9",
+   "text": "07",
+   "value": [ "0", "7" ]
+}
+[1770879430.793][INFO]: Waiting for pending navigations...
+[1770879430.794][INFO]: Done waiting for pending navigations. Status: ok
+[1770879430.807][INFO]: Waiting for pending navigations...
+[1770879430.808][INFO]: Done waiting for pending navigations. Status: ok
+[1770879430.808][INFO]: [83903d26d21bda0c81d3c289cf3ce383] RESPONSE TypeElement
+[1770879430.809][INFO]: [83903d26d21bda0c81d3c289cf3ce383] COMMAND FindElement {
+   "using": "xpath",
+   "value": "//input[@aria-label='Minute']"
+}
+[1770879430.809][INFO]: Waiting for pending navigations...
+[1770879430.809][INFO]: Done waiting for pending navigations. Status: ok
+[1770879430.812][INFO]: Waiting for pending navigations...
+[1770879430.813][INFO]: Done waiting for pending navigations. Status: ok
+[1770879430.813][INFO]: [83903d26d21bda0c81d3c289cf3ce383] RESPONSE FindElement {
+   "element-6066-11e4-a52e-4f735466cecf": "f.CB6BAE40A2FC2E5787BC5235C05660A0.d.D5AFFBDB4BB6764669543287E887EB7A.e.10"
+}
+[1770879430.814][INFO]: [83903d26d21bda0c81d3c289cf3ce383] COMMAND TypeElement {
+   "id": "f.CB6BAE40A2FC2E5787BC5235C05660A0.d.D5AFFBDB4BB6764669543287E887EB7A.e.10",
+   "text": "30",
+   "value": [ "3", "0" ]
+}
+[1770879430.814][INFO]: Waiting for pending navigations...
+[1770879430.814][INFO]: Done waiting for pending navigations. Status: ok
+[1770879430.829][INFO]: Waiting for pending navigations...
+[1770879430.830][INFO]: Done waiting for pending navigations. Status: ok
+[1770879430.830][INFO]: [83903d26d21bda0c81d3c289cf3ce383] RESPONSE TypeElement
+[1770879430.831][INFO]: [83903d26d21bda0c81d3c289cf3ce383] COMMAND FindElement {
+   "using": "xpath",
+   "value": "//span[text()='Submit']"
+}
+[1770879430.831][INFO]: Waiting for pending navigations...
+[1770879430.831][INFO]: Done waiting for pending navigations. Status: ok
+[1770879430.835][INFO]: Waiting for pending navigations...
+[1770879430.835][INFO]: Done waiting for pending navigations. Status: ok
+[1770879430.835][INFO]: [83903d26d21bda0c81d3c289cf3ce383] RESPONSE FindElement {
+   "element-6066-11e4-a52e-4f735466cecf": "f.CB6BAE40A2FC2E5787BC5235C05660A0.d.D5AFFBDB4BB6764669543287E887EB7A.e.33"
+}
+[1770879430.836][INFO]: [83903d26d21bda0c81d3c289cf3ce383] COMMAND ClickElement {
+   "id": "f.CB6BAE40A2FC2E5787BC5235C05660A0.d.D5AFFBDB4BB6764669543287E887EB7A.e.33"
+}
+[1770879430.836][INFO]: Waiting for pending navigations...
+[1770879430.837][INFO]: Done waiting for pending navigations. Status: ok
+[1770879430.855][INFO]: Waiting for pending navigations...
+[1770879430.857][INFO]: Done waiting for pending navigations. Status: ok
+[1770879430.857][INFO]: [83903d26d21bda0c81d3c289cf3ce383] RESPONSE ClickElement
+[1770879433.873][INFO]: [83903d26d21bda0c81d3c289cf3ce383] COMMAND Quit {
+}
+[1770879433.928][INFO]: [83903d26d21bda0c81d3c289cf3ce383] RESPONSE Quit
