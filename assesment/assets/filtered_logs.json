@@ -5,24 +5,24 @@
             "RESPONSE": null
         },
         {
-            "COMMAND": "[1770918174.327][INFO]: [76912c89f67ec344031fa7b47a9c556f] COMMAND InitSession {\n   \"capabilities\": {\n      \"firstMatch\": [ {\n         \"browserName\": \"chrome\",\n         \"goog:chromeOptions\": {\n            \"args\": [ \"--remote-allow-origins=*\" ],\n            \"binary\": \"/Applications/Google Chrome.app/Contents/MacOS/Google Chrome\",\n            \"extensions\": [  ]\n         },\n         \"goog:loggingPrefs\": {\n            \"browser\": \"ALL\",\n            \"driver\": \"ALL\"\n         }\n      } ]\n   }\n}\n",
-            "RESPONSE": "[1770918174.774][INFO]: [76912c89f67ec344031fa7b47a9c556f] RESPONSE InitSession {\n   \"capabilities\": {\n      \"acceptInsecureCerts\": false,\n      \"browserName\": \"chrome\",\n      \"browserVersion\": \"144.0.7559.133\",\n      \"chrome\": {\n         \"chromedriverVersion\": \"144.0.7559.133 (7da823b1d594d1b49797911900e003ec96a8c0e7-refs/branch-heads/7559@{#4253})\",\n         \"userDataDir\": \"/var/folders/p2/chmmwk0s52n7kj8xr3894jv00000gn/T/org.chromium.Chromium.scoped_dir.Okb3l8\"\n      },\n      \"fedcm:accounts\": true,\n      \"goog:chromeOptions\": {\n         \"debuggerAddress\": \"localhost:54978\"\n      },\n      \"goog:processID\": 33970,\n      \"networkConnectionEnabled\": false,\n      \"pageLoadStrategy\": \"normal\",\n      \"platformName\": \"mac\",\n      \"proxy\": {\n      },\n      \"setWindowRect\": true,\n      \"strictFileInteractability\": false,\n      \"timeouts\": {\n         \"implicit\": 0,\n         \"pageLoad\": 300000,\n         \"script\": 30000\n      },\n      \"unhandledPromptBehavior\": \"dismiss and notify\",\n      \"webauthn:extension:credBlob\": true,\n      \"webauthn:extension:largeBlob\": true,\n      \"webauthn:extension:minPinLength\": true,\n      \"webauthn:extension:prf\": true,\n      \"~~~\": \"...\"\n   },\n   \"sessionId\": \"76912c89f67ec344031fa7b47a9c556f\"\n}\n"
+            "COMMAND": "[1771036654.840][INFO]: [bd46342647f71e4b197738951bc0ad86] COMMAND InitSession {\n   \"capabilities\": {\n      \"firstMatch\": [ {\n         \"browserName\": \"chrome\",\n         \"goog:chromeOptions\": {\n            \"args\": [ \"--no-sandbox\", \"--disable-dev-shm-usage\", \"--disable-gpu\", \"--window-size=1920,1080\" ],\n            \"binary\": \"/Applications/Google Chrome.app/Contents/MacOS/Google Chrome\",\n            \"extensions\": [  ]\n         }\n      } ]\n   }\n}\n",
+            "RESPONSE": "[1771036655.663][INFO]: [bd46342647f71e4b197738951bc0ad86] RESPONSE InitSession {\n   \"capabilities\": {\n      \"acceptInsecureCerts\": false,\n      \"browserName\": \"chrome\",\n      \"browserVersion\": \"144.0.7559.133\",\n      \"chrome\": {\n         \"chromedriverVersion\": \"144.0.7559.133 (7da823b1d594d1b49797911900e003ec96a8c0e7-refs/branch-heads/7559@{#4253})\",\n         \"userDataDir\": \"/var/folders/p2/chmmwk0s52n7kj8xr3894jv00000gn/T/org.chromium.Chromium.scoped_dir.BdsA9U\"\n      },\n      \"fedcm:accounts\": true,\n      \"goog:chromeOptions\": {\n         \"debuggerAddress\": \"localhost:49296\"\n      },\n      \"goog:processID\": 2250,\n      \"networkConnectionEnabled\": false,\n      \"pageLoadStrategy\": \"normal\",\n      \"platformName\": \"mac\",\n      \"proxy\": {\n      },\n      \"setWindowRect\": true,\n      \"strictFileInteractability\": false,\n      \"timeouts\": {\n         \"implicit\": 0,\n         \"pageLoad\": 300000,\n         \"script\": 30000\n      },\n      \"unhandledPromptBehavior\": \"dismiss and notify\",\n      \"webauthn:extension:credBlob\": true,\n      \"webauthn:extension:largeBlob\": true,\n      \"webauthn:extension:minPinLength\": true,\n      \"webauthn:extension:prf\": true,\n      \"~~~\": \"...\"\n   },\n   \"sessionId\": \"bd46342647f71e4b197738951bc0ad86\"\n}\n"
         },
         {
-            "COMMAND": "[1770918174.809][INFO]: [76912c89f67ec344031fa7b47a9c556f] COMMAND MaximizeWindow {\n}\n",
-            "RESPONSE": "[1770918174.824][INFO]: [76912c89f67ec344031fa7b47a9c556f] RESPONSE MaximizeWindow {\n   \"height\": 872,\n   \"width\": 1512,\n   \"x\": 0,\n   \"y\": 33\n}\n"
+            "COMMAND": "[1771036655.702][INFO]: [bd46342647f71e4b197738951bc0ad86] COMMAND SetTimeouts {\n   \"implicit\": 15000\n}\n",
+            "RESPONSE": null
         },
         {
-            "COMMAND": "[1770918174.827][INFO]: [76912c89f67ec344031fa7b47a9c556f] COMMAND Navigate {\n   \"url\": \"https://docs.google.com/forms/d/e/1FAIpQLSep9LTMntH5YqIXa5nkiPKSs283kdwitBBhXWyZdAS-e4CxBQ/viewform\"\n}\n",
-            "RESPONSE": "[1770918175.535][INFO]: [76912c89f67ec344031fa7b47a9c556f] RESPONSE Navigate\n"
+            "COMMAND": "[1771036655.704][INFO]: [bd46342647f71e4b197738951bc0ad86] COMMAND Navigate {\n   \"url\": \"https://docs.google.com/forms/d/e/1FAIpQLSep9LTMntH5YqIXa5nkiPKSs283kdwitBBhXWyZdAS-e4CxBQ/viewform?usp=send_form\"\n}\n",
+            "RESPONSE": "[1771036656.754][INFO]: [bd46342647f71e4b197738951bc0ad86] RESPONSE Navigate\n"
         },
         {
-            "COMMAND": "[1770918175.542][INFO]: [76912c89f67ec344031fa7b47a9c556f] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"(//input[@type='text'])[1]\"\n}\n",
-            "RESPONSE": "[1770918175.850][INFO]: [76912c89f67ec344031fa7b47a9c556f] RESPONSE FindElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.F5865E5D3ACC7BF33453678ED721D877.d.9CB36DC0C9AC27D2163E4A3E9A445BA9.e.6\"\n}\n"
+            "COMMAND": "[1771036656.856][INFO]: [bd46342647f71e4b197738951bc0ad86] COMMAND GetTitle {\n}\n",
+            "RESPONSE": "[1771036656.857][INFO]: [bd46342647f71e4b197738951bc0ad86] RESPONSE GetTitle \"QA Assignment - Automate Google Forms\"\n"
         },
         {
-            "COMMAND": "[1770918175.861][INFO]: [76912c89f67ec344031fa7b47a9c556f] COMMAND TypeElement {\n   \"id\": \"f.F5865E5D3ACC7BF33453678ED721D877.d.9CB36DC0C9AC27D2163E4A3E9A445BA9.e.6\",\n   \"text\": \"Crio Learner\",\n   \"value\": [ \"C\", \"r\", \"i\", \"o\", \" \", \"L\", \"e\", \"a\", \"r\", \"n\", \"e\", \"r\" ]\n}\n",
-            "RESPONSE": "[1770918175.876][INFO]: [76912c89f67ec344031fa7b47a9c556f] RESPONSE TypeElement ERROR element not interactable\n  (Session info: chrome=144.0.7559.133)\n"
+            "COMMAND": "[1771036656.858][INFO]: [bd46342647f71e4b197738951bc0ad86] COMMAND GetUrl {\n}\n",
+            "RESPONSE": "[1771036656.859][INFO]: [bd46342647f71e4b197738951bc0ad86] RESPONSE GetUrl \"https://docs.google.com/forms/d/e/1FAIpQLSep9LTMntH5YqIXa5nkiPKSs283kdwitBBhXWyZdAS-e4CxBQ/viewform\"\n"
         }
     ]
 }
